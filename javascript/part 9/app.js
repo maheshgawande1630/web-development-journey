@@ -11,6 +11,7 @@ for(link of box){
     link.style.color="purple";
 }
 
+
 let para=document.querySelector("#description");
 console.log(para.style);
 para.style.color="brown";
@@ -34,5 +35,20 @@ box2.classList.toggle("pinkbg");
 let newP=document.createElement("p");
 newP.innerText="hii my name is peeeeterrrrr parkarrrr";
 
+
 let body=document.querySelector("body");
 body.appendChild(newP);
+body.append("hi i am spiderman");
+body.prepend("hii there Peterr here....");
+
+box2.appendChild(newP);
+box2.append(" the rakshkkk");
+
+let card=document.querySelector(".card");
+
+let vari=document.createElement("p");
+vari.innerText="Kya hal hai dosto";
+
+card.insertAdjacentElement("beforeend",vari);
+
+
